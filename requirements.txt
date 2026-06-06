@@ -1,0 +1,24 @@
+# Core
+flask>=3.0.0
+gunicorn>=21.2.0
+
+# Database
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.9     # PostgreSQL support (Railway/Render)
+
+# Google Gemini (free via Google AI Studio)
+google-generativeai>=0.8.0
+
+# HTTP
+requests>=2.31.0
+
+# Scrapling (web scraping engine)
+scrapling>=0.4.8
+curl_cffi>=0.15.0
+playwright==1.59.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Utils
+lxml>=6.1.0
